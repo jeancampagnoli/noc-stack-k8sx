@@ -1,6 +1,7 @@
 <<<<<<< HEAD
 # noc-stack
-Stack de NOC - Docker, Zabbix, Prometheus, Grafana, Cadvisor e NodeExporter.
+Stack de NOC - Kubernetes, Zabbix, Prometheus, Grafana, Cadvisor e NodeExporter.
+
 =======
 # noc-stack-k8sx
 Stack - kubernetes API
